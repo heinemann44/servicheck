@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  gap: 4px;
+}
+
+.estrela {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 2px;
+  transition:
+    color 0.15s,
+    transform 0.15s;
+  line-height: 1;
+}
+
+.estrela:disabled {
+  cursor: default;
+}
+
+.preenchida {
+  color: var(--cor-alerta);
+}
+
+.vazia {
+  color: #e0e0e0;
+}
+
+.estrela:not(:disabled):hover {
+  transform: scale(1.15);
+}

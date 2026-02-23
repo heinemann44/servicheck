@@ -1,0 +1,360 @@
+/* Layout geral */
+.main {
+  padding-top: 60px; /* altura do Header fixo */
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.loading {
+  padding-top: 100px;
+  text-align: center;
+  color: var(--cor-texto-secundario);
+  font-size: 1rem;
+}
+
+/* Secoes */
+.secao {
+  padding: 24px 16px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.secao:last-child {
+  border-bottom: none;
+}
+
+/* Bloco 2 - Saudacao */
+.saudacao {
+  font-size: 1.4rem;
+  font-weight: normal;
+  color: var(--cor-texto-principal);
+  margin-bottom: 8px;
+}
+
+.saudacao strong {
+  font-weight: bold;
+}
+
+.descricao {
+  font-size: 0.9rem;
+  color: var(--cor-texto-secundario);
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.tituloRelatorio {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  color: var(--cor-texto-principal);
+  margin-bottom: 16px;
+}
+
+/* Card Resumo */
+.cardResumo {
+  background: var(--cor-fundo-claro);
+  border-radius: var(--border-radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resumoLinha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--cor-texto-principal);
+}
+
+.resumoIcone {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+/* Badge status */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.badgePendente {
+  background: var(--cor-texto-secundario);
+  color: #ffffff;
+}
+
+.badgeFinalizado {
+  background: var(--cor-aprovado);
+  color: #ffffff;
+}
+
+.badgeIcone {
+  font-size: 0.85rem;
+}
+
+/* Bloco 3 - Detalhes do Veiculo */
+.tituloSecao {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--cor-texto-principal);
+  margin-bottom: 16px;
+}
+
+.placaContainer {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.cardDados {
+  background: var(--cor-fundo-branco);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--border-radius);
+  padding: 20px;
+}
+
+.logoMontadora {
+  height: 40px;
+  width: auto;
+  margin-bottom: 16px;
+}
+
+.dadosGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.dadoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dadoLabel {
+  font-size: 0.75rem;
+  color: var(--cor-texto-secundario);
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.dadoValor {
+  font-size: 0.9rem;
+  color: var(--cor-texto-principal);
+}
+
+/* Bloco 4 - Checklist */
+.checklistGrupo {
+  margin-bottom: 20px;
+}
+
+.checklistGrupo:last-child {
+  margin-bottom: 0;
+}
+
+.checklistCategoriaBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: var(--cor-fundo-escuro);
+  color: #ffffff;
+  padding: 10px 16px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.checklistCategoriaBtn:hover {
+  opacity: 0.9;
+}
+
+.checklistToggle {
+  font-size: 0.7rem;
+}
+
+.checklistItens {
+  background: var(--cor-fundo-branco);
+  border: 1px solid var(--cor-borda);
+  border-top: none;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  padding: 4px 16px;
+}
+
+/* Extras do item (imagens antes/depois e anotacao) */
+.itemExtras {
+  padding: 8px 0 12px 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.itemImagens {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.itemImagemBloco {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itemImagemLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: var(--cor-texto-secundario);
+}
+
+.itemImagem {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid var(--cor-borda);
+  object-fit: cover;
+  max-height: 140px;
+}
+
+.itemAnotacao {
+  font-size: 0.8rem;
+  color: var(--cor-texto-secundario);
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Bloco 5 - Andamento */
+.fotosAndamento {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fotoCard {
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  border: 1px solid var(--cor-borda);
+}
+
+.fotoImagem {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.fotoLegenda {
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  color: var(--cor-texto-secundario);
+  background: var(--cor-fundo-branco);
+}
+
+/* Bloco 7 - Avaliacao */
+.avaliacaoContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.avaliacaoMensagem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.avaliacaoTexto {
+  font-size: 0.95rem;
+  color: var(--cor-texto-principal);
+}
+
+.avaliacaoErro {
+  font-size: 0.8rem;
+  color: var(--cor-reprovado);
+}
+
+.googleLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--border-radius);
+  font-size: 0.875rem;
+  color: var(--cor-texto-principal);
+  transition: background 0.2s;
+}
+
+.googleLink:hover {
+  background: var(--cor-fundo-claro);
+}
+
+.googleIcone {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #4285f4;
+}
+
+/* Bloco 8 - Rodape */
+.rodape {
+  background: var(--cor-fundo-escuro);
+  color: #ffffff;
+  padding: 32px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.rodapeLogo {
+  height: 28px;
+  width: auto;
+  margin-bottom: 8px;
+}
+
+.rodapeNome {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.rodapeInfo {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.rodapeTagline {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin-top: 12px;
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+  .secao {
+    padding: 32px 24px;
+  }
+
+  .saudacao {
+    font-size: 1.6rem;
+  }
+
+  .dadosGrid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}

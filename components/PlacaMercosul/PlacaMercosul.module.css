@@ -1,0 +1,44 @@
+.placa {
+  display: inline-block;
+  width: 280px;
+  border: 3px solid #808080;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.faixaAzul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #003399;
+  padding: 4px 0;
+}
+
+.bandeira {
+  font-size: 0.75rem;
+}
+
+.pais {
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.corpo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.texto {
+  font-family: "Courier New", monospace;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a1a1a;
+  letter-spacing: 6px;
+}

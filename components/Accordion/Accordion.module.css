@@ -1,0 +1,55 @@
+.accordion {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--cor-fundo-branco);
+  border: none;
+  cursor: pointer;
+  font-family: var(--fonte-principal);
+  transition: background 0.2s;
+}
+
+.cabecalho:hover {
+  background: var(--cor-fundo-claro);
+}
+
+.titulo {
+  font-size: 0.875rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: var(--cor-texto-principal);
+}
+
+.chevron {
+  font-size: 0.65rem;
+  color: var(--cor-texto-secundario);
+  transition: transform 0.3s ease;
+}
+
+.aberto {
+  transform: rotate(180deg);
+}
+
+.corpo {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.visivel {
+  max-height: 1000px;
+}
+
+.conteudo {
+  padding: 16px;
+  border-top: 1px solid var(--cor-borda);
+}

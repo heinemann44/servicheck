@@ -1,0 +1,109 @@
+.container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--cor-fundo-branco);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--cor-texto-secundario);
+  background: var(--cor-fundo-claro);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.tr {
+  transition: background 0.15s;
+}
+
+.tr:hover {
+  background: var(--cor-fundo-claro);
+}
+
+.td {
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  color: var(--cor-texto-principal);
+  border-bottom: 1px solid var(--cor-borda);
+  vertical-align: middle;
+}
+
+.tr:last-child .td {
+  border-bottom: none;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.vazio {
+  padding: 48px 24px;
+  text-align: center;
+  color: var(--cor-texto-secundario);
+  background: var(--cor-fundo-branco);
+  border-radius: var(--border-radius);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Mobile: cards layout */
+@media (max-width: 767px) {
+  .tabela thead {
+    display: none;
+  }
+
+  .tabela,
+  .tabela tbody,
+  .tr,
+  .td {
+    display: block;
+    width: 100%;
+  }
+
+  .tr {
+    margin-bottom: 12px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+  }
+
+  .tr:hover {
+    background: var(--cor-fundo-branco);
+  }
+
+  .td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--cor-borda);
+  }
+
+  .td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--cor-texto-secundario);
+  }
+
+  .td:last-child {
+    border-bottom: none;
+  }
+
+  .acoes {
+    justify-content: flex-end;
+  }
+}

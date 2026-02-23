@@ -1,0 +1,28 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--border-radius);
+  background: var(--cor-fundo-branco);
+}
+
+.qrcode {
+  flex-shrink: 0;
+}
+
+.titulo {
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: var(--cor-texto-principal);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.descricao {
+  font-size: 0.75rem;
+  color: var(--cor-texto-secundario);
+  line-height: 1.4;
+  text-transform: uppercase;
+}

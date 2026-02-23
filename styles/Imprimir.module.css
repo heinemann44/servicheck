@@ -1,0 +1,291 @@
+/* Layout geral - split desktop */
+.pagina {
+  display: flex;
+  min-height: 100vh;
+  background: #e0e0e0;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-size: 1rem;
+  color: var(--cor-texto-secundario);
+}
+
+/* Painel esquerdo - Preview */
+.painelPreview {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px;
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+/* Painel direito - Configuracoes */
+.painelConfig {
+  width: 380px;
+  flex-shrink: 0;
+  background: var(--cor-fundo-branco);
+  border-left: 1px solid var(--cor-borda);
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+.configConteudo {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.configTitulo {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--cor-texto-principal);
+}
+
+.configBotoes {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.configBotoes > * {
+  flex: 1;
+}
+
+/* ======================== */
+/* Folha A4 Preview         */
+/* ======================== */
+.folhaA4 {
+  width: 210mm;
+  min-height: 297mm;
+  background: var(--cor-fundo-branco);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  padding: 24mm 20mm;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 10pt;
+  color: var(--cor-texto-principal);
+}
+
+/* Cabecalho da folha */
+.folhaCabecalho {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--cor-fundo-escuro);
+}
+
+.folhaLogo {
+  height: 40px;
+  width: auto;
+}
+
+.folhaCabecalhoTexto {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.folhaOficina {
+  font-size: 12pt;
+  font-weight: bold;
+}
+
+.folhaEndereco {
+  font-size: 8pt;
+  color: var(--cor-texto-secundario);
+}
+
+/* Titulo */
+.folhaTitulo {
+  font-size: 14pt;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 8px 0;
+}
+
+/* Resumo (data + status) */
+.folhaResumo {
+  display: flex;
+  gap: 32px;
+  padding: 10px 16px;
+  background: var(--cor-fundo-claro);
+  border-radius: 4px;
+}
+
+.folhaResumoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Labels e valores */
+.folhaLabel {
+  font-size: 7pt;
+  font-weight: bold;
+  color: var(--cor-texto-secundario);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.folhaValor {
+  font-size: 9pt;
+  color: var(--cor-texto-principal);
+}
+
+/* Secoes */
+.folhaSecao {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.folhaSecaoTitulo {
+  font-size: 10pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+/* Placa centralizada */
+.folhaPlaca {
+  display: flex;
+  justify-content: center;
+}
+
+/* Grid de dados */
+.folhaDadosGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.folhaDadoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Checklist */
+.folhaChecklist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 16px;
+}
+
+/* Fotos grid */
+.folhaFotosGrid {
+  display: grid;
+  grid-template-columns: repeat(var(--colunas, 2), 1fr);
+  gap: 8px;
+}
+
+.folhaFotoItem {
+  border: 1px solid var(--cor-borda);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.folhaFotoImg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.folhaFotoLegenda {
+  padding: 4px 6px;
+  font-size: 7pt;
+  color: var(--cor-texto-secundario);
+  background: var(--cor-fundo-claro);
+}
+
+/* Rodape da folha */
+.folhaRodape {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--cor-borda);
+  text-align: center;
+  font-size: 7pt;
+  color: var(--cor-texto-secundario);
+}
+
+/* ======================== */
+/* Responsividade           */
+/* ======================== */
+
+/* Mobile: empilha verticalmente, esconde config por padrao */
+@media (max-width: 1023px) {
+  .pagina {
+    flex-direction: column;
+    background: var(--cor-fundo-branco);
+  }
+
+  .painelPreview {
+    padding: 16px;
+    overflow-x: auto;
+  }
+
+  .folhaA4 {
+    width: 100%;
+    min-height: auto;
+    padding: 16px;
+    box-shadow: none;
+    font-size: 9pt;
+  }
+
+  .painelConfig {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--cor-borda);
+  }
+}
+
+/* ======================== */
+/* CSS de Impressao         */
+/* ======================== */
+@media print {
+  .pagina {
+    display: block;
+    background: none;
+    min-height: auto;
+  }
+
+  .painelPreview {
+    padding: 0;
+    overflow: visible;
+  }
+
+  .painelConfig {
+    display: none !important;
+  }
+
+  .folhaA4 {
+    width: 100%;
+    min-height: auto;
+    box-shadow: none;
+    padding: 10mm;
+    page-break-inside: avoid;
+  }
+
+  .folhaSecao {
+    page-break-inside: avoid;
+  }
+
+  .folhaFotosGrid {
+    page-break-inside: avoid;
+  }
+}

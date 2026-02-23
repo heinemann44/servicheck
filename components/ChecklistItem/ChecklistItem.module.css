@@ -1,0 +1,41 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 0.875rem;
+  font-weight: bold;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.aprovado {
+  background: var(--cor-aprovado);
+}
+
+.reprovado {
+  background: var(--cor-reprovado);
+}
+
+.naoVerificado {
+  background: var(--cor-texto-secundario);
+}
+
+.nome {
+  font-size: 0.9rem;
+  color: var(--cor-texto-principal);
+}

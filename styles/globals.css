@@ -1,0 +1,64 @@
+:root {
+  --cor-primaria: #28a745;
+  --cor-primaria-hover: #218838;
+  --cor-fundo-escuro: #1a2a4a;
+  --cor-fundo-claro: #f5f5f5;
+  --cor-fundo-branco: #ffffff;
+  --cor-texto-principal: #212529;
+  --cor-texto-secundario: #6c757d;
+  --cor-aprovado: #28a745;
+  --cor-reprovado: #dc3545;
+  --cor-alerta: #ffc107;
+  --cor-borda: #dee2e6;
+  --cor-selecao: #1a3a5c;
+  --fonte-principal: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --border-radius: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto-principal);
+  background: var(--cor-fundo-claro);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsividade - Breakpoints */
+/* Mobile first (default) */
+/* Tablet: min-width 768px */
+/* Desktop: min-width 1024px */
+/* Desktop grande: min-width 1280px */
+
+/* CSS de Impressao */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .area-impressao,
+  .area-impressao * {
+    visibility: visible;
+  }
+  .area-impressao {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+  .painel-configuracao {
+    display: none;
+  }
+}
